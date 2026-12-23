@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the associated paper."
+title: "Electron Beam Shaping with Optically Addressed Photovoltaic Membranes: data and analysis code"
+authors:
+  - family-names: Koppell
+    given-names: S. A.
+  - family-names: Israel
+    given-names: Y.
+  - family-names: Bowman
+    given-names: A. J.
+  - family-names: Kasevich
+    given-names: M. A.
+license: MIT
+repository-code: "https://github.com/sakoppell/photovoltaic-phase-plate"
